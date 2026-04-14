@@ -1,0 +1,405 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000001 /* AppDelegate.swift */; };
+		A10000000000000000000002 /* StatusBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000002 /* StatusBarController.swift */; };
+		A10000000000000000000003 /* HotkeyRecorderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000003 /* HotkeyRecorderView.swift */; };
+		A10000000000000000000004 /* PreferencesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000004 /* PreferencesViewController.swift */; };
+		A10000000000000000000005 /* PreferencesWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000005 /* PreferencesWindowController.swift */; };
+		A10000000000000000000006 /* ConfigStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000006 /* ConfigStore.swift */; };
+		A10000000000000000000007 /* Hotkey.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000007 /* Hotkey.swift */; };
+		A10000000000000000000008 /* HotkeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000008 /* HotkeyManager.swift */; };
+		A10000000000000000000009 /* KeyCodeTranslator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000009 /* KeyCodeTranslator.swift */; };
+		A1000000000000000000000B /* TypingEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000B /* TypingEngine.swift */; };
+		A1000000000000000000000C /* LaunchAgentManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000C /* LaunchAgentManager.swift */; };
+		A1000000000000000000000D /* PermissionsChecker.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000D /* PermissionsChecker.swift */; };
+		A1000000000000000000000E /* Log.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000E /* Log.swift */; };
+		A1000000000000000000000F /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000F /* Cocoa.framework */; };
+		A10000000000000000000010 /* Carbon.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A20000000000000000000010 /* Carbon.framework */; };
+		A10000000000000000000011 /* ApplicationServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A20000000000000000000011 /* ApplicationServices.framework */; };
+		A10000000000000000000012 /* MainMenuBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000015 /* MainMenuBuilder.swift */; };
+		A10000000000000000000013 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000016 /* main.swift */; };
+		A10000000000000000000014 /* ShortcutItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000017 /* ShortcutItem.swift */; };
+		A10000000000000000000015 /* ShortcutRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000018 /* ShortcutRowView.swift */; };
+		A10000000000000000000016 /* AuthenticationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000019 /* AuthenticationManager.swift */; };
+		A10000000000000000000017 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001A /* Assets.xcassets */; };
+		A10000000000000000000018 /* TextTransformService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001B /* TextTransformService.swift */; };
+		A10000000000000000000019 /* SelectedTextReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001C /* SelectedTextReader.swift */; };
+		A1000000000000000000001A /* ShortcutFolder.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001D /* ShortcutFolder.swift */; };
+		A1000000000000000000001B /* SelectiveInsertPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001E /* SelectiveInsertPicker.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A20000000000000000000001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		A20000000000000000000002 /* StatusBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBarController.swift; sourceTree = "<group>"; };
+		A20000000000000000000003 /* HotkeyRecorderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyRecorderView.swift; sourceTree = "<group>"; };
+		A20000000000000000000004 /* PreferencesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferencesViewController.swift; sourceTree = "<group>"; };
+		A20000000000000000000005 /* PreferencesWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferencesWindowController.swift; sourceTree = "<group>"; };
+		A20000000000000000000006 /* ConfigStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfigStore.swift; sourceTree = "<group>"; };
+		A20000000000000000000007 /* Hotkey.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Hotkey.swift; sourceTree = "<group>"; };
+		A20000000000000000000008 /* HotkeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyManager.swift; sourceTree = "<group>"; };
+		A20000000000000000000009 /* KeyCodeTranslator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyCodeTranslator.swift; sourceTree = "<group>"; };
+		A2000000000000000000000B /* TypingEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TypingEngine.swift; sourceTree = "<group>"; };
+		A2000000000000000000000C /* LaunchAgentManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchAgentManager.swift; sourceTree = "<group>"; };
+		A2000000000000000000000D /* PermissionsChecker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionsChecker.swift; sourceTree = "<group>"; };
+		A2000000000000000000000E /* Log.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Log.swift; sourceTree = "<group>"; };
+		A2000000000000000000000F /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = System/Library/Frameworks/Cocoa.framework; sourceTree = SDKROOT; };
+		A20000000000000000000010 /* Carbon.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Carbon.framework; path = System/Library/Frameworks/Carbon.framework; sourceTree = SDKROOT; };
+		A20000000000000000000011 /* ApplicationServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ApplicationServices.framework; path = System/Library/Frameworks/ApplicationServices.framework; sourceTree = SDKROOT; };
+		A20000000000000000000012 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A20000000000000000000013 /* KBMaster.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = KBMaster.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20000000000000000000014 /* Info-Debug.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info-Debug.plist"; sourceTree = "<group>"; };
+		A20000000000000000000015 /* MainMenuBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainMenuBuilder.swift; sourceTree = "<group>"; };
+		A20000000000000000000016 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		A20000000000000000000017 /* ShortcutItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShortcutItem.swift; sourceTree = "<group>"; };
+		A20000000000000000000018 /* ShortcutRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShortcutRowView.swift; sourceTree = "<group>"; };
+		A20000000000000000000019 /* AuthenticationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthenticationManager.swift; sourceTree = "<group>"; };
+		A2000000000000000000001A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A2000000000000000000001B /* TextTransformService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextTransformService.swift; sourceTree = "<group>"; };
+		A2000000000000000000001C /* SelectedTextReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectedTextReader.swift; sourceTree = "<group>"; };
+		A2000000000000000000001D /* ShortcutFolder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShortcutFolder.swift; sourceTree = "<group>"; };
+		A2000000000000000000001E /* SelectiveInsertPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectiveInsertPicker.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A30000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000000000000000000000F /* Cocoa.framework in Frameworks */,
+				A10000000000000000000010 /* Carbon.framework in Frameworks */,
+				A10000000000000000000011 /* ApplicationServices.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A40000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A40000000000000000000002 /* KBMaster */,
+				A40000000000000000000003 /* KBMaster/Resources */,
+				A40000000000000000000004 /* Frameworks */,
+				A40000000000000000000005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A40000000000000000000002 /* KBMaster */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000001 /* AppDelegate.swift */,
+				A20000000000000000000015 /* MainMenuBuilder.swift */,
+				A20000000000000000000016 /* main.swift */,
+				A20000000000000000000002 /* StatusBarController.swift */,
+				A40000000000000000000006 /* Preferences */,
+				A40000000000000000000007 /* Modules */,
+			);
+			path = KBMaster;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000003 /* KBMaster/Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000012 /* Info.plist */,
+				A20000000000000000000014 /* Info-Debug.plist */,
+				A2000000000000000000001A /* Assets.xcassets */,
+			);
+			path = KBMaster/Resources;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000004 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000000F /* Cocoa.framework */,
+				A20000000000000000000010 /* Carbon.framework */,
+				A20000000000000000000011 /* ApplicationServices.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000013 /* KBMaster.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000006 /* Preferences */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000003 /* HotkeyRecorderView.swift */,
+				A20000000000000000000004 /* PreferencesViewController.swift */,
+				A20000000000000000000005 /* PreferencesWindowController.swift */,
+				A20000000000000000000018 /* ShortcutRowView.swift */,
+			);
+			path = Preferences;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000007 /* Modules */ = {
+			isa = PBXGroup;
+			children = (
+				A40000000000000000000008 /* Config */,
+				A40000000000000000000009 /* Hotkey */,
+				A4000000000000000000000A /* Typing */,
+				A4000000000000000000000B /* Lifecycle */,
+				A4000000000000000000000C /* Permissions */,
+				A4000000000000000000000D /* Logging */,
+			);
+			path = Modules;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000008 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000006 /* ConfigStore.swift */,
+				A2000000000000000000001D /* ShortcutFolder.swift */,
+				A20000000000000000000017 /* ShortcutItem.swift */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000009 /* Hotkey */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000007 /* Hotkey.swift */,
+				A20000000000000000000008 /* HotkeyManager.swift */,
+				A20000000000000000000009 /* KeyCodeTranslator.swift */,
+			);
+			path = Hotkey;
+			sourceTree = "<group>";
+		};
+		A4000000000000000000000A /* Typing */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000000B /* TypingEngine.swift */,
+				A2000000000000000000001B /* TextTransformService.swift */,
+				A2000000000000000000001C /* SelectedTextReader.swift */,
+				A2000000000000000000001E /* SelectiveInsertPicker.swift */,
+			);
+			path = Typing;
+			sourceTree = "<group>";
+		};
+		A4000000000000000000000B /* Lifecycle */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000000C /* LaunchAgentManager.swift */,
+			);
+			path = Lifecycle;
+			sourceTree = "<group>";
+		};
+		A4000000000000000000000C /* Permissions */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000000D /* PermissionsChecker.swift */,
+				A20000000000000000000019 /* AuthenticationManager.swift */,
+			);
+			path = Permissions;
+			sourceTree = "<group>";
+		};
+		A4000000000000000000000D /* Logging */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000000E /* Log.swift */,
+			);
+			path = Logging;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A50000000000000000000001 /* KBMaster */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A90000000000000000000001 /* Build configuration list for PBXNativeTarget "KBMaster" */;
+			buildPhases = (
+				A30000000000000000000002 /* Sources */,
+				A30000000000000000000003 /* Resources */,
+				A30000000000000000000001 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KBMaster;
+			productName = KBMaster;
+			productReference = A20000000000000000000013 /* KBMaster.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A60000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1500;
+				ORGANIZATIONNAME = Studio11;
+				TargetAttributes = {
+					A50000000000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A90000000000000000000002 /* Build configuration list for PBXProject "KBMaster" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A40000000000000000000001;
+			productRefGroup = A40000000000000000000005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A50000000000000000000001 /* KBMaster */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A30000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000017 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A30000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000001 /* AppDelegate.swift in Sources */,
+				A10000000000000000000012 /* MainMenuBuilder.swift in Sources */,
+				A10000000000000000000013 /* main.swift in Sources */,
+				A10000000000000000000002 /* StatusBarController.swift in Sources */,
+				A10000000000000000000003 /* HotkeyRecorderView.swift in Sources */,
+				A10000000000000000000004 /* PreferencesViewController.swift in Sources */,
+				A10000000000000000000005 /* PreferencesWindowController.swift in Sources */,
+				A10000000000000000000006 /* ConfigStore.swift in Sources */,
+				A10000000000000000000014 /* ShortcutItem.swift in Sources */,
+				A10000000000000000000007 /* Hotkey.swift in Sources */,
+				A10000000000000000000008 /* HotkeyManager.swift in Sources */,
+				A10000000000000000000009 /* KeyCodeTranslator.swift in Sources */,
+				A1000000000000000000000B /* TypingEngine.swift in Sources */,
+				A1000000000000000000000C /* LaunchAgentManager.swift in Sources */,
+				A1000000000000000000000D /* PermissionsChecker.swift in Sources */,
+				A10000000000000000000016 /* AuthenticationManager.swift in Sources */,
+				A1000000000000000000000E /* Log.swift in Sources */,
+				A10000000000000000000015 /* ShortcutRowView.swift in Sources */,
+				A10000000000000000000018 /* TextTransformService.swift in Sources */,
+				A10000000000000000000019 /* SelectedTextReader.swift in Sources */,
+				A1000000000000000000001A /* ShortcutFolder.swift in Sources */,
+				A1000000000000000000001B /* SelectiveInsertPicker.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A80000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "KBMaster/Resources/Info-Debug.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.studio11.kbmaster;
+				PRODUCT_NAME = KBMaster;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A80000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = KBMaster/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.studio11.kbmaster;
+				PRODUCT_NAME = KBMaster;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A80000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.studio11.kbmaster;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A80000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.studio11.kbmaster;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A90000000000000000000001 /* Build configuration list for PBXNativeTarget "KBMaster" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A80000000000000000000001 /* Debug */,
+				A80000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A90000000000000000000002 /* Build configuration list for PBXProject "KBMaster" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A80000000000000000000003 /* Debug */,
+				A80000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A60000000000000000000001 /* Project object */;
+}
